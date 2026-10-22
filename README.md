@@ -1,0 +1,2 @@
+# CSPC
+collection of projects
